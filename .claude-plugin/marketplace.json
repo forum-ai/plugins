@@ -11,8 +11,8 @@
       "source": {
         "source": "github",
         "repo": "forum-ai/mp-mcp",
-        "ref": "v0.4.2",
-        "sha": "cfa7779b8ea525acf171c709b02b836bee7bbc36"
+        "ref": "v0.4.3",
+        "sha": "a27c936e3c48d338c7ab734b8df57ae72651a371"
       },
       "description": "Live Materials Project data in Claude Code: every MP API endpoint, band structures, DOS, phonons, phase diagrams and MP's documentation, with a skill that knows which call answers which materials question"
     }
